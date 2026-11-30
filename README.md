@@ -1,3 +1,4 @@
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 [![Rank](https://make.fun/badge/btc-race-24h-20261130-0200/aurorabelle788/btc-race-24h-20261130-0200-v1/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
 [![Reward](https://make.fun/badge/btc-race-24h-20261130-0200/aurorabelle788/btc-race-24h-20261130-0200-v1/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
 [![Entries](https://make.fun/badge/btc-race-24h-20261130-0200/aurorabelle788/btc-race-24h-20261130-0200-v1/entries.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
